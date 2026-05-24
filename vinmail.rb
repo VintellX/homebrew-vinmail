@@ -3,12 +3,12 @@ class Vinmail < Formula
   homepage "https://github.com/VintellX/vinmail"
 
   stable do
-    url "https://github.com/VintellX/vinmail/archive/refs/tags/v1.1.0.tar.gz"
-    sha256 "39da8aac31b19225583524dc0a584fe7c2972ca57bea07418bee3ade17c55c8d"
+    url "https://github.com/VintellX/vinmail/archive/refs/tags/v1.1.1.tar.gz"
+    sha256 "a35159829ab18e3d3dc89db757d8c82e0d06bbd7768672a5841a05f7f17fb9f6"
   end
 
   head do
-    url "https://github.com/VintellX/vinmail.git", :branch => "main"
+    url "https://github.com/VintellX/vinmail.git", :branch => "master"
   end
 
   depends_on "msmtp"
@@ -69,6 +69,9 @@ class Vinmail < Formula
 
       On first run VinMail will seed:
         ~/.mailrc
+
+      To read manual:
+        man vinmail
 
       To get started:
         vinmail
