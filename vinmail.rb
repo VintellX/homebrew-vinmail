@@ -3,8 +3,8 @@ class Vinmail < Formula
   homepage "https://github.com/VintellX/vinmail"
 
   stable do
-    url "https://github.com/VintellX/vinmail/archive/refs/tags/v1.1.1.tar.gz"
-    sha256 "a35159829ab18e3d3dc89db757d8c82e0d06bbd7768672a5841a05f7f17fb9f6"
+    url "https://github.com/VintellX/vinmail/archive/refs/tags/v1.1.2.tar.gz"
+    sha256 "a2b5beef204e9b912ec4436c80d04f41914acb88f66ea1727c1522c201bff464"
   end
 
   head do
