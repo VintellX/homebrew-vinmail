@@ -3,8 +3,8 @@ class Vinmail < Formula
   homepage "https://github.com/VintellX/vinmail"
 
   stable do
-    url "https://github.com/VintellX/vinmail/archive/refs/tags/v1.2.0.tar.gz"
-    sha256 "bd9ea11744497394aae7d4fe6b9fa03b12283031b3cc82bc037804ebd4e13168"
+    url "https://github.com/VintellX/vinmail/archive/refs/tags/v1.2.1.tar.gz"
+    sha256 "d3ecd2d44da96ad2eaf99c7cac8c84129363d7386196e043c994200df9c6e502"
   end
 
   head do
@@ -39,6 +39,8 @@ class Vinmail < Formula
     (lib/"vinmail").install "usr/lib/vinmail/ui.sh"
     (lib/"vinmail").install "usr/lib/vinmail/accounts.sh"
     (lib/"vinmail").install "usr/lib/vinmail/compose.sh"
+    (lib/"vinmail").install "usr/lib/vinmail/drafts.sh"
+    (lib/"vinmail").install "usr/lib/vinmail/reply.sh"
 
     # shared data (config template adn mailrc)
     (share/"vinmail").install "usr/share/vinmail/account.conf.template"
@@ -86,6 +88,8 @@ class Vinmail < Formula
     assert_predicate lib/"vinmail/ui.sh",       :exist?
     assert_predicate lib/"vinmail/accounts.sh", :exist?
     assert_predicate lib/"vinmail/compose.sh",  :exist?
+    assert_predicate lib/"vinmail/drafts.sh",   :exist?
+    assert_predicate lib/"vinmail/reply.sh",    :exist?
 
     assert_predicate share/"vinmail/account.conf.template", :exist?
     assert_predicate share/"vinmail/mailrc",                :exist?
